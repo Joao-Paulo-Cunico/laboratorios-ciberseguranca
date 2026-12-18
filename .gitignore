@@ -1,0 +1,14 @@
+# Artefatos locais
+__pycache__/
+*.py[cod]
+
+# Dados potencialmente sensíveis ou gerados durante os testes
+chave.key
+log.txt
+
+# Configurações locais e credenciais
+.env
+*.pem
+*.key
+credentials*
+secrets*
