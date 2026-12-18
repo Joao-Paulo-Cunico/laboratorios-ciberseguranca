@@ -214,9 +214,11 @@ Ao submeter o código corrigido para uma nova verificação, o agente confirma q
 As capturas de tela abaixo ilustram a diferença prática entre a abordagem investigativa do **DIO Agent especializado** e a resposta de um assistente genérico.
 
 ![Conversa com o DIO Agent especializado](images/resposta%20do%20agente.png)
+
 *Figura 1: O DIO Agent especializado faz perguntas para compreender o contexto do estudante antes de recomendar ações ou correções.*
 
 ![Conversa com o ChatGPT genérico](images/resposta%20chatgpt.png)
+
 *Figura 2: Resposta de um modelo genérico, que tende a entregar explicações e soluções diretas sem investigar o cenário ou o nível do usuário.*
 
 ### Recomendações de capturas adicionais
